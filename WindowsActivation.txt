@@ -1,0 +1,16 @@
+Complete reference for windows Activation key in your system.
+
+     At first open in your system then click Win + x now you show few option search Terminal(Admin) or PowerShell(Admin) and click here.
+     Now you show a search bar suggest for search command, Then you type this command irm https://get.activated.win | iex and click Enter key.
+     You show a list  like this 
+                                [1] HWID     -Windows
+                                [2] Ohook    -office
+                                [3]Tsforge   -Windows/office/ESU
+                                .....   etc.
+    click 1 key and enter for Windows Activation ,wait a few second and done.
+
+
+  
+
+If you want to Office without purchase
+   Just click 2 and enter and wait then done.
